@@ -1,5 +1,5 @@
 ---
-name: claude-jobs
+name: jobs skill
 description: Find job openings at tech companies. Use when user asks about jobs, careers, openings, positions, roles, or salaries - either at specific companies or general tech job queries.
 allowed-tools: WebFetch
 ---
