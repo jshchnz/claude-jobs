@@ -254,6 +254,7 @@ allowed-tools: WebFetch
 | wave | https://boards-api.greenhouse.io/v1/boards/wavemm1/jobs?content=true |
 | waymo | https://boards-api.greenhouse.io/v1/boards/waymo/jobs?content=true |
 | creditgenie | https://api.ashbyhq.com/posting-api/job-board/creditgenie |
+| linglulink | https://gist.github.com/fuxiuht/d1f780f47b79dfa7712fb96ae5958445 |
 
 Add your company: https://github.com/jshchnz/claude-jobs
 
